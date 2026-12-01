@@ -12,12 +12,22 @@ export const Counter = () => {
     // e viene quindi avviato una sola volta.
     useEffect(() => {
         // setInterval richiama la funzione ogni 1000 millisecondi (1 secondo).
-        setInterval(() => {
+        const id = setInterval(() => {
             // Aggiorniamo il valore usando il valore precedente, c, per evitare
             // di perdere aggiornamenti tra una ripetizione e l'altra.
             setCount(c => c + 1);
         }, 1000);
+
+        function culo(){
+            console.log('giancarloculo');
+            clearInterval(id);
+        }
+
+        return culo;
     }, []);
+
+    
+    
 
     return (
         <>

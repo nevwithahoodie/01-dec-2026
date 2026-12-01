@@ -1,4 +1,5 @@
 // Importa lo stile globale specifico del componente App.
+import { useState } from 'react';
 import './App.css'
 // Importa i componenti personalizzati utilizzati nella pagina.
 import { Counter } from './components/Counter'
@@ -6,6 +7,7 @@ import { Titolo } from './components/Titolo'
 
 // Componente principale dell'applicazione React.
 function App() {
+  const[show,setShow] = useState(false);
 
   // Restituisce la struttura visualizzata nel browser.
   return <div>
@@ -13,6 +15,8 @@ function App() {
     <h1 className='ciccio'> sono nev</h1>
     {/* Visualizza il componente Titolo. */}
     <Titolo />
+    {show && <Counter/>}
+    <button onClick={() => setShow(!show)}>pippone</button>
     {/* Visualizza il componente Counter con il contatore animato. */}
     <Counter />
   </div>
