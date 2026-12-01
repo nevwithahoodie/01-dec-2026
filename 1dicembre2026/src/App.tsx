@@ -24,3 +24,5 @@ function App() {
 
 // Esporta App per poterlo utilizzare come componente principale in main.tsx.
 export default App
+
+const url = 'https://jsonplaceholder.typecode.com/users';
