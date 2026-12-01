@@ -4,6 +4,7 @@ import './App.css'
 // Importa i componenti personalizzati utilizzati nella pagina.
 import { Counter } from './components/Counter'
 import { Titolo } from './components/Titolo'
+import { UserList } from './components/UserList';
 
 // Componente principale dell'applicazione React.
 function App() {
@@ -19,6 +20,7 @@ function App() {
     <button onClick={() => setShow(!show)}>pippone</button>
     {/* Visualizza il componente Counter con il contatore animato. */}
     <Counter />
+    <UserList />
   </div>
 }
 
